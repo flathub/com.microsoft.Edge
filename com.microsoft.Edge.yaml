@@ -128,8 +128,8 @@ modules:
     sources:
       - type: extra-data
         # From https://packages.microsoft.com/repos/edge/pool/main/m/microsoft-edge-beta
-        url: https://packages.microsoft.com/repos/edge/pool/main/m/microsoft-edge-beta/microsoft-edge-beta_159.0.4402.36-1_amd64.deb
-        sha256: d9e9947a22fac084643b7797266772e8cc2b32e53c13b4f8333c6a3e880cbe7a
+        url: https://packages.microsoft.com/repos/edge/pool/main/m/microsoft-edge-beta/microsoft-edge-beta_159.0.4402.48-1_amd64.deb
+        sha256: e72e63e867ef306e72d2ea7ac19984cd8d26fc15379b8ff7d4a8424105e81fed
         filename: edge.deb
         x-checker-data:
           type: debian-repo
@@ -137,7 +137,7 @@ modules:
           root: https://packages.microsoft.com/repos/edge
           dist: stable
           component: main
-        size: 206713562
+        size: 206899070
       - type: script
         dest-filename: stub_sandbox.sh
         commands:

@@ -4,7 +4,9 @@
   <id>com.microsoft.Edge</id>
   <launchable type="desktop-id">com.microsoft.Edge.desktop</launchable>
   <name>Microsoft Edge</name>
+  <name xml:lang="fa">اج مایکروسافت</name>
   <developer_name>Microsoft Corporation</developer_name>
+  <developer_name xml:lang="fa">شرکت مایکروسافت</developer_name>
   <summary>Introducing the new Microsoft Edge web browser. It’s time to expect more. More privacy. More control. More productivity. More value.</summary>
   <metadata_license>CC0-1.0</metadata_license>
   <project_license>LicenseRef-proprietary</project_license>
